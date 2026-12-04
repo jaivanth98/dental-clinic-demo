@@ -6,15 +6,19 @@
 //  Nothing in app/ needs to change.
 //
 //  To keep a previous demo, copy this file into
-//  config/presets/<name>.ts first. (Kuralo's old config is
-//  already saved in config/presets/kuralo.ts.)
+//  config/presets/<name>.ts first.
+//  Saved presets: config/presets/brightsmile.ts, kuralo.ts
+//
+//  >>> THIS IS A FICTIONAL SAMPLE (Kaveri Dental Care, Trichy)
+//      built to show what a personalised prospect demo looks
+//      like. Swap in a real clinic's details before sending.
 // ============================================================
 
 const business = {
   // ---------- Core brand ----------
-  businessName: "BrightSmile Dental",
-  shortName: "BrightSmile",
-  logoText: "BS", // 2–3 chars shown in the logo chip
+  businessName: "Kaveri Dental Care",
+  shortName: "Kaveri",
+  logoText: "KD", // 2–3 chars shown in the logo chip
   tagline: "Gentle, modern dentistry in {{city}}.",
 
   // ---------- Brand colours (any valid CSS colour) ----------
@@ -22,56 +26,56 @@ const business = {
   accentColor: "#0e8f6e", // deep mint — accent text, highlights
 
   // ---------- Contact ----------
-  phoneDisplay: "+91 98765 43210",
-  phoneHref: "tel:+919876543210",
-  whatsappNumber: "919876543210", // country code + number, digits only
-  whatsappMessage: "Hi BrightSmile Dental, I'd like to book an appointment.",
-  email: "hello@brightsmiledental.in",
+  phoneDisplay: "+91 90470 12345", // PLACEHOLDER — swap for the real number
+  phoneHref: "tel:+919047012345",
+  whatsappNumber: "919047012345", // country code + number, digits only
+  whatsappMessage: "Hi Kaveri Dental Care, I'd like to book an appointment.",
+  email: "frontdesk@kaveridental.in",
   // Street address, shown in Contact + footer
-  addressLines: ["No. 24, 100 Feet Road", "Indiranagar, Bengaluru 560038"],
-  city: "Bengaluru",
+  addressLines: ["12, 10th Cross West", "Thillai Nagar, Tiruchirappalli 620018"],
+  city: "Trichy",
   // Google Maps embed — just change the q=... query to the clinic's address.
   // (No API key needed; works in an <iframe>.)
-  mapQuery: "BrightSmile Dental, Indiranagar, Bengaluru",
+  mapQuery: "Thillai Nagar, Tiruchirappalli, Tamil Nadu",
 
   // Opening hours (shown in Contact + chat knowledge)
   hours: [
-    { days: "Mon – Fri", time: "9:00 AM – 8:00 PM" },
-    { days: "Saturday", time: "9:00 AM – 6:00 PM" },
-    { days: "Sunday", time: "Closed (emergencies only)" },
+    { days: "Mon – Sat", time: "9:30 AM – 9:00 PM" },
+    { days: "Sunday", time: "10:00 AM – 1:00 PM" },
+    { days: "Emergencies", time: "Call anytime" },
   ],
 
   // Small social proof line under the logo / in the hero
-  rating: { score: "4.9", count: "320+" },
+  rating: { score: "4.8", count: "180+" },
 
   // ---------- Hero ----------
   hero: {
-    eyebrow: "Now accepting new patients",
-    headline: "A healthier, brighter smile starts here.",
-    sub: "Painless check-ups, same-day appointments and honest advice — from a team that treats you like family. Book online in under a minute.",
+    eyebrow: "Now accepting new patients in Thillai Nagar",
+    headline: "Trichy's gentle choice for a healthier smile.",
+    sub: "Painless check-ups, same-day appointments and honest, upfront pricing — from a Thillai Nagar team that treats you like family. Book online in under a minute.",
     primaryCta: { label: "Book an appointment", href: "#book" },
-    secondaryCta: { label: "Call the clinic", href: "tel:+919876543210" },
+    secondaryCta: { label: "Call the clinic", href: "tel:+919047012345" },
     // Optional hero photo URL. Leave "" to use the built-in illustration.
     image: "",
   },
 
   // ---------- Trust stats (the strip under the hero) ----------
   stats: [
-    { value: "15,000+", label: "Smiles cared for" },
-    { value: "4.9★", label: "Google rating" },
-    { value: "20+", label: "Years of experience" },
+    { value: "12,000+", label: "Smiles cared for" },
+    { value: "4.8★", label: "Google rating" },
+    { value: "15+", label: "Years in Trichy" },
     { value: "Same day", label: "Emergency slots" },
   ],
 
   // ---------- Services ----------
   // icon is any emoji; price is a short "from" line (optional).
   services: [
-    { icon: "🦷", name: "Dental Check-up & Cleaning", desc: "A thorough exam, scaling and polishing to keep your teeth and gums healthy.", price: "from ₹500" },
-    { icon: "✨", name: "Teeth Whitening", desc: "Safe, in-clinic whitening for a noticeably brighter smile in a single visit.", price: "from ₹6,000" },
-    { icon: "🪥", name: "Braces & Aligners", desc: "Metal, ceramic and clear aligners to straighten teeth at any age.", price: "from ₹25,000" },
-    { icon: "🦾", name: "Dental Implants", desc: "Permanent, natural-looking replacements for missing teeth.", price: "from ₹22,000" },
-    { icon: "🩹", name: "Root Canal Treatment", desc: "Modern, single-sitting root canals — comfortable and nearly painless.", price: "from ₹4,500" },
-    { icon: "👶", name: "Kids' Dentistry", desc: "Gentle, friendly care that helps children build healthy habits for life.", price: "from ₹400" },
+    { icon: "🦷", name: "Dental Check-up & Cleaning", desc: "A thorough exam, scaling and polishing to keep your teeth and gums healthy.", price: "from ₹400" },
+    { icon: "✨", name: "Teeth Whitening", desc: "Safe, in-clinic whitening for a noticeably brighter smile in a single visit.", price: "from ₹5,000" },
+    { icon: "🪥", name: "Braces & Aligners", desc: "Metal, ceramic and clear aligners to straighten teeth at any age.", price: "from ₹22,000" },
+    { icon: "🦾", name: "Dental Implants", desc: "Permanent, natural-looking replacements for missing teeth.", price: "from ₹20,000" },
+    { icon: "🩹", name: "Root Canal Treatment", desc: "Modern, single-sitting root canals — comfortable and nearly painless.", price: "from ₹3,500" },
+    { icon: "👶", name: "Kids' Dentistry", desc: "Gentle, friendly care that helps children build healthy habits for life.", price: "from ₹300" },
   ],
 
   // ---------- Why choose us ----------
@@ -85,16 +89,16 @@ const business = {
   // ---------- Doctors / team ----------
   // Add a photo URL to show a real photo; leave "" for an initials avatar.
   doctors: [
-    { name: "Dr. Ananya Rao", role: "Chief Dental Surgeon", creds: "BDS, MDS (Prosthodontics)", bio: "20+ years restoring smiles, with a special focus on implants and full-mouth rehabilitation.", photo: "" },
-    { name: "Dr. Vikram Shetty", role: "Orthodontist", creds: "BDS, MDS (Orthodontics)", bio: "Braces and clear-aligner specialist who has straightened thousands of smiles across all ages.", photo: "" },
-    { name: "Dr. Meera Nair", role: "Endodontist & Pediatric Dentist", creds: "BDS, MDS (Endodontics)", bio: "Known for painless root canals and a calm, friendly way with anxious patients and children.", photo: "" },
+    { name: "Dr. Senthil Kumar", role: "Chief Dental Surgeon", creds: "BDS, MDS (Prosthodontics)", bio: "15+ years restoring smiles in Trichy, with a special focus on implants and full-mouth rehabilitation.", photo: "" },
+    { name: "Dr. Priya Lakshmi", role: "Orthodontist", creds: "BDS, MDS (Orthodontics)", bio: "Braces and clear-aligner specialist who has straightened smiles for patients of every age.", photo: "" },
+    { name: "Dr. Arun Prakash", role: "Endodontist & Pediatric Dentist", creds: "BDS, MDS (Endodontics)", bio: "Known for painless root canals and a calm, friendly way with anxious patients and children.", photo: "" },
   ],
 
   // ---------- Testimonials ----------
   testimonials: [
-    { name: "Priya Menon", location: "Indiranagar", rating: 5, text: "I used to dread the dentist. The team here is so gentle and patient — my root canal was genuinely painless. Highly recommend!" },
-    { name: "Rahul Verma", location: "Koramangala", rating: 5, text: "Booked online in the morning and got an emergency slot the same afternoon. Clean, modern clinic and very honest about pricing." },
-    { name: "Sana Kapoor", location: "HSR Layout", rating: 5, text: "Took my 6-year-old here and she actually enjoyed it. Dr. Meera is amazing with kids. We've found our family dentist." },
+    { name: "Deepa Ramesh", location: "Srirangam", rating: 5, text: "I used to dread the dentist. The team here is so gentle — my root canal was genuinely painless. The best clinic in Trichy I've been to." },
+    { name: "Mohammed Ashraf", location: "Cantonment", rating: 5, text: "Booked online in the morning and got a same-day slot. Clean, modern clinic and very honest about the pricing before starting." },
+    { name: "Kavitha Sundar", location: "K.K. Nagar", rating: 5, text: "Took my 7-year-old here and she actually enjoyed it. Dr. Arun is wonderful with kids. We've found our family dentist." },
   ],
 
   // ---------- FAQ (shown on the page; the chat uses knowledge.md) ----------
@@ -102,7 +106,7 @@ const business = {
     { q: "Do I need an appointment, or can I walk in?", a: "Both work! You can book online or by phone, and we also keep same-day slots open for emergencies and walk-ins." },
     { q: "Does a root canal hurt?", a: "With modern anaesthesia and single-sitting techniques, most patients feel little to nothing. We'll make sure you're comfortable throughout." },
     { q: "Do you offer EMI or payment plans?", a: "Yes — for treatments like implants, braces and aligners we offer no-cost EMI options. Ask us at your visit." },
-    { q: "Is the clinic open on weekends?", a: "We're open Monday to Saturday, and available for emergencies on Sunday. See our hours in the Contact section." },
+    { q: "Are you open on Sundays?", a: "We're open Monday to Saturday till 9 PM, Sunday mornings 10 AM–1 PM, and reachable for emergencies anytime. See our hours in the Contact section." },
   ],
 
   // ---------- Booking form ----------
@@ -122,10 +126,10 @@ const business = {
   },
 
   // ---------- AI chat widget (the receptionist) ----------
-  agentName: "Priya",
-  agentRole: "BrightSmile front desk",
+  agentName: "Divya",
+  agentRole: "Kaveri front desk",
   welcomeMessage:
-    "Hi! 👋 I'm Priya from BrightSmile Dental. I can help with appointments, treatments, prices or timings — what can I do for you?",
+    "Vanakkam! 👋 I'm Divya from Kaveri Dental Care. I can help with appointments, treatments, prices or timings — what can I do for you?",
   suggestedQuestions: [
     "How much is a cleaning?",
     "Do you have slots this week?",
