@@ -61,7 +61,7 @@ export default function Booking() {
               <p className="mt-4 text-porcelain/75 leading-relaxed">{booking.subtitle}</p>
             </div>
             <ul className="mt-10 space-y-3 text-[15px] text-porcelain/90">
-              {["Free first consultation", "No-cost EMI available", "Same-day emergency slots"].map(
+              {["Free first consultation", "0% payment plans available", "Same-day emergency slots"].map(
                 (t) => (
                   <li key={t} className="flex items-center gap-3">
                     <svg className="w-5 h-5 text-mint flex-shrink-0" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth={2}>
